@@ -48,8 +48,8 @@ https://github.com/SundanceMultiprocessorTechnology/VCS-2/tree/master/Hardware/X
 # Building the firmware and generating standalone tests
 
 ## Steps:
-1. Create a folder and extract inside the corresponding repository "ZXXXX".
-2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM192_ZXXXX.tcl".
+1. Download the Firmware repository.
+2. Open Vivado, and go to "Tools -> Run tcl Script..." Browse "FM192_ZXXXX.tcl", in ../Firmware/2018.3/ZUXXX/FM192-RU/
 
 This creates the project, it generates the bitstream and exports the .hdf file too. They can be found at: 
 * \<project_path\>/FM192_ZXXXX/FM192_ZXXXX.runs/impl_1/\*.bit
